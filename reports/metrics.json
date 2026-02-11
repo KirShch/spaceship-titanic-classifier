@@ -1,0 +1,59 @@
+{
+  "project": "Spaceship Titanic Classification",
+  "timestamp": "2026-02-10T14:30:00",
+  "data": {
+    "train_size": 8693,
+    "test_size": 4277,
+    "features_count": 14,
+    "target_balance": {
+      "True": 0.504,
+      "False": 0.496
+    }
+  },
+  "models_comparison": {
+    "RandomForest": {
+      "cv_accuracy": 0.7911,
+      "cv_std": 0.0032
+    },
+    "XGBoost": {
+      "cv_accuracy": 0.7863,
+      "cv_std": 0.0084
+    },
+    "LightGBM": {
+      "cv_accuracy": 0.7941,
+      "cv_std": 0.0075
+    },
+    "CatBoost": {
+      "cv_accuracy": 0.7958,
+      "cv_std": 0.0067
+    }
+  },
+  "baseline_model": {
+    "algorithm": "RandomForest",
+    "cv_accuracy": 0.7901,
+    "cv_std": 0.0065,
+    "train_accuracy": 0.7878,
+    "kaggle_public_score": 0.78629
+  },
+  "baseline_model_feature_eng": {
+    "algorithm": "RandomForest",
+    "cv_accuracy": 0.8003,
+    "cv_std": 0.01
+  },
+  "final_model": {
+    "algorithm": "CatBoost",
+    "cv_accuracy": 0.8055,
+    "cv_std": 0.0072,
+    "train_accuracy": 0.8309,
+    "overfitting_delta": 0.0268,
+    "improvement_vs_baseline": "+0.0154",
+    "kaggle_public_score": 0.80406
+  },
+  "feature_importance_top5": [
+    {"feature": "HomePlanet", "importance": 0.147},
+    {"feature": "Spa", "importance": 0.138},
+    {"feature": "CryoSleep", "importance": 0.133},
+    {"feature": "VRDeck", "importance": 0.123},
+    {"feature": "Deck", "importance": 0.094}
+  ]
+}
