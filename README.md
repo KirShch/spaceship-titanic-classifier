@@ -47,11 +47,11 @@ CatBoost Classifier (оптимизированный через Optuna)
 
 ## 📊 Результаты
 
-| Модель | CV Accuracy | Std | Улучшение | Kaggle Public |
+| Модель | CV Accuracy | Std | Kaggle Public | Улучшение |
 |--------|-------------|-----|-----------|---------------|
-| Baseline (RandomForest) | 0.7901 | ±0.0065 | — | 0.78629 |
-| Baseline (RandomForest) Фича-инжиниринг | 0.8003 | ±0.01 | +1.0% | — |
-| **Final (CatBoost)** | **0.8055** | **±0.0072** | **+1.5%** | **0.80406** |
+| Baseline (RandomForest) | 0.7901 | ±0.0065 | 0.78629 | — |
+| Baseline (RandomForest) Фича-инжиниринг | 0.8003 | ±0.01 | — | — |
+| **Final (CatBoost)** | **0.8055** | **±0.0072** | **0.80406** | **+2.2%** |
 
 **ТОП-5 признаков по важности:**
 1. `HomePlanet` (14.7%)
